@@ -25,9 +25,14 @@ A modern and responsive personal portfolio website showcasing my Java projects, 
 Visit the page: https://ankitpandeyportfolio.netlify.app/
 
 ## Screenshots
-(Add screenshots later)
-![Screenshot1](image.png)
+Screenshot1:
+![Home](image.png)
 
+Screenshot2
+![About](image-1.png)
+
+Screenshot3:
+![Skills](image-2.png)
 ## Installation
 
 Clone the repository:
